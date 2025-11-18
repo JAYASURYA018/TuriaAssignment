@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background: #f6f7fb; padding: 30px; }
+.page { max-width: 900px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; margin-bottom: 12px; align-items: center; }
+label { font-size: 13px; color: #333; }
+input, select { padding: 8px 10px; border: 1px solid #ccc; border-radius: 4px; width: 100%; box-sizing: border-box; }
+button { padding: 8px 14px; border: none; background: #0066ff; color: #fff; border-radius: 4px; cursor: pointer; }
+button:disabled { opacity: 0.7; cursor: not-allowed; }
+h1, h3 { margin: 6px 0 12px; }
